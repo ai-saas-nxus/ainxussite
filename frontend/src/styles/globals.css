@@ -1,0 +1,43 @@
+/* Global utility classes */
+.glass {
+  background: rgba(255, 255, 255, 0.02);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.text-glow {
+  text-shadow: 0 0 20px rgba(245, 158, 11, 0.3);
+}
+
+.clip-hex {
+  clip-path: polygon(50% 0%, 100% 25%, 100% 75%, 50% 100%, 0% 75%, 0% 25%);
+}
+
+/* Cursor Animation */
+#cursor-ring {
+  transition: transform 0.15s ease-out, width 0.3s, height 0.3s;
+}
+#cursor-dot {
+  transition: transform 0.1s ease-out;
+}
+
+/* Loader */
+.loader-overlay {
+  animation: fadeOut 0.5s ease-in-out 2.5s forwards;
+}
+@keyframes fadeOut {
+  to {
+    opacity: 0;
+    visibility: hidden;
+  }
+}
+
+@keyframes loading {
+  0% {
+    transform: translateX(-100%);
+  }
+  100% {
+    transform: translateX(200%);
+  }
+}
